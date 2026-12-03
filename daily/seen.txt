@@ -1831,3 +1831,15 @@ GHSA-8hg8-hwrf-3r2c
 GHSA-wjhv-vvm2-cxv5
 GHSA-5p88-5r6j-c4f9
 GHSA-hj66-39x3-5ccj
+GHSA-w7qm-p234-6866
+GHSA-mp9w-x27r-5jr3
+GHSA-ppjf-mrw7-5wm8
+GHSA-mqpw-fvvg-55qf
+GHSA-jm57-r6vj-mwg9
+GHSA-8hwp-77gp-rh5w
+GHSA-rgq8-hr8g-gvwf
+GHSA-298x-3jqf-3wvc
+GHSA-r7vh-qcqh-xgxj
+GHSA-grq5-392v-h23m
+GHSA-6jqc-5xm9-wj8m
+GHSA-vwq6-4j3w-7rgx
