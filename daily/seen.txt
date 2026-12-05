@@ -1867,3 +1867,9 @@ GHSA-4qvj-g2x7-22mq
 GHSA-ww4r-fjw7-gp4h
 GHSA-8gmp-6939-qjw7
 GHSA-5jqm-qgj7-p69j
+GHSA-cgmq-5fr9-9gvc
+GHSA-4p49-pvv3-2qqr
+GHSA-h2fg-qxjq-5j2j
+GHSA-2v4j-rx5v-ph57
+GHSA-fjwf-xjgm-gr67
+GHSA-c3cf-rq9c-2hg9
