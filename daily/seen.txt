@@ -1873,3 +1873,16 @@ GHSA-h2fg-qxjq-5j2j
 GHSA-2v4j-rx5v-ph57
 GHSA-fjwf-xjgm-gr67
 GHSA-c3cf-rq9c-2hg9
+GHSA-wjvj-5wgq-gf25
+GHSA-gcvj-f6wp-x4rm
+GHSA-cmc5-fj2v-47vr
+GHSA-cc9q-jj3c-vxv8
+GHSA-j553-w9gf-528v
+GHSA-jpxq-9f6j-52jv
+GHSA-m5wx-43gm-5w7v
+GHSA-h6rh-5mxm-wqvf
+GHSA-hpcx-2w3f-f523
+GHSA-hch9-2qf3-wjwh
+GHSA-q93v-rc4j-499q
+GHSA-jjv7-h974-mjch
+GHSA-2423-hhxp-6h4p
