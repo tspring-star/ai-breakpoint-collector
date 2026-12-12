@@ -1958,3 +1958,12 @@ GHSA-6cvq-fv2g-f64f
 GHSA-8g25-3r2j-v4rj
 GHSA-8vp5-ccjf-rmmr
 GHSA-xwwf-6vcm-4m63
+GHSA-jqc3-62m9-mm53
+GHSA-xv5j-cwgj-22r4
+GHSA-mmg9-chh2-hppr
+GHSA-g5c8-w9fp-h5vm
+GHSA-4pxc-9x5p-39fc
+GHSA-867r-wj7c-mj46
+GHSA-xmf2-j9ch-h4j8
+GHSA-mqfw-f48p-2vc8
+GHSA-hvvp-67p3-j379
