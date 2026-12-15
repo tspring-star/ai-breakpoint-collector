@@ -1971,3 +1971,11 @@ GHSA-cqgw-mx53-jx73
 GHSA-h437-rmrq-g8w5
 GHSA-c4xx-96vf-gqrf
 GHSA-9gmm-89w6-6cw4
+GHSA-3vxc-mpm6-wj4q
+GHSA-9fp9-43mj-jp2w
+GHSA-pc3r-p96q-hvjg
+GHSA-63w4-vw77-hrfg
+GHSA-hgvh-fxr8-cq32
+GHSA-qxgp-9hpm-j9c4
+GHSA-jmwm-4rp3-4jq2
+GHSA-gpgh-gj6x-w5cg
