@@ -1979,3 +1979,12 @@ GHSA-hgvh-fxr8-cq32
 GHSA-qxgp-9hpm-j9c4
 GHSA-jmwm-4rp3-4jq2
 GHSA-gpgh-gj6x-w5cg
+GHSA-x8pr-m63j-63q3
+GHSA-9cwp-j8r9-j7x7
+GHSA-5xc8-h59p-mv2g
+GHSA-6fj8-j5r2-8w73
+GHSA-vp79-7g87-329c
+GHSA-8g8p-g8w9-r4j3
+GHSA-3jf7-33vc-hgf4
+GHSA-rf9j-4xrx-92g3
+GHSA-fm5f-fp2q-66xv
