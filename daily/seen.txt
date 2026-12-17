@@ -1988,3 +1988,17 @@ GHSA-8g8p-g8w9-r4j3
 GHSA-3jf7-33vc-hgf4
 GHSA-rf9j-4xrx-92g3
 GHSA-fm5f-fp2q-66xv
+GHSA-3p95-mgrw-c735
+GHSA-qc22-rmgc-vg94
+GHSA-gvmf-84xp-5c4j
+GHSA-x439-qj45-4w3j
+GHSA-89h6-gjwq-7789
+GHSA-qxx4-4246-5rxc
+GHSA-qjpx-wvgh-m3fr
+GHSA-j78g-jqhv-xpx8
+GHSA-v94w-jrjx-q2mj
+GHSA-wvrv-fwcq-m7jr
+GHSA-g23q-5hxq-2fhm
+GHSA-54g8-58jj-28f5
+GHSA-v267-gpq6-pvhv
+GHSA-cm5f-r44g-83m4
