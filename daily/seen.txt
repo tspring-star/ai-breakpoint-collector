@@ -2031,3 +2031,11 @@ GHSA-j83q-x68c-6g7q
 GHSA-3v32-276c-5vmh
 GHSA-75fv-wj7v-w567
 GHSA-v93m-mgcr-cp2r
+GHSA-hjr4-mh6h-94rf
+GHSA-q78j-7p3f-mfmm
+GHSA-q33p-r5q9-vv65
+GHSA-3x5c-p986-ph6q
+GHSA-2598-xp5r-f3hh
+GHSA-fw27-hm6m-gjr7
+GHSA-8mfq-hj9m-g66v
+GHSA-vqqg-q2ph-g77m
