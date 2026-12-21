@@ -2039,3 +2039,9 @@ GHSA-2598-xp5r-f3hh
 GHSA-fw27-hm6m-gjr7
 GHSA-8mfq-hj9m-g66v
 GHSA-vqqg-q2ph-g77m
+GHSA-qr2p-hggv-x5m4
+GHSA-4m9h-74wj-6396
+GHSA-579g-pw74-57h7
+GHSA-m7mh-2q2g-rqg3
+GHSA-3hj4-q93v-44vv
+GHSA-wwfm-2xq3-vpvc
