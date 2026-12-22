@@ -2045,3 +2045,12 @@ GHSA-579g-pw74-57h7
 GHSA-m7mh-2q2g-rqg3
 GHSA-3hj4-q93v-44vv
 GHSA-wwfm-2xq3-vpvc
+GHSA-p2hj-w28g-m55c
+GHSA-c242-46m2-q4p9
+GHSA-66f3-j49c-fwc6
+GHSA-93pp-5ppg-7wmf
+GHSA-3rv7-5h7j-3r59
+GHSA-h2jc-pq9j-p32v
+GHSA-f5wf-w55p-gh7q
+GHSA-qvf3-59hr-4xp8
+GHSA-38p3-23jq-jg6p
