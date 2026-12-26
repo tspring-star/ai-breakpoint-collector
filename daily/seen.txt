@@ -2099,3 +2099,6 @@ GHSA-436w-44hc-5gmw
 GHSA-c65h-r6g2-wq2j
 GHSA-fx5w-wpqg-ghcj
 GHSA-v82f-gqmr-h757
+GHSA-wxq3-qxfj-2452
+GHSA-g73w-v5cm-jjpf
+GHSA-57vw-655r-pxrh
